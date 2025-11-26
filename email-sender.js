@@ -5,14 +5,14 @@ const nodemailer = require("nodemailer");
 const transporter = nodemailer.createTransport({
   service: "gmail",
   auth: {
-    user: "metaastore@gmail.com", // Replace with your email
-    pass: "Metaastore369", // Replace with your app password (not regular password)
+    user: "", // Replace with your email
+    pass: "", // Replace with your app password (not regular password)
   },
 });
 
 // Email configuration
 const mailOptions = {
-  from: "simeonogunyinka@gmail.com",
+  from: "",
   to: "simeonthedeveloper@gmail.com", // Replace with recipient email
   subject: "Test Email from Node.js",
   text: "Hello from Node.js! This is a test email.",
